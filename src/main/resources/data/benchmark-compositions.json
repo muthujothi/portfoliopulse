@@ -1,0 +1,182 @@
+[
+  {
+    "name": "S&P 500",
+    "ticker": "^GSPC",
+    "market": "US",
+    "sectorWeights": {
+      "Technology": 0.3123,
+      "Financials": 0.1315,
+      "Healthcare": 0.1168,
+      "Consumer Discretionary": 0.1023,
+      "Communication Services": 0.0887,
+      "Industrials": 0.0842,
+      "Consumer Staples": 0.0598,
+      "Energy": 0.0381,
+      "Real Estate": 0.0224,
+      "Materials": 0.0218,
+      "Utilities": 0.0221
+    }
+  },
+  {
+    "name": "NASDAQ 100",
+    "ticker": "^NDX",
+    "market": "US",
+    "sectorWeights": {
+      "Technology": 0.5123,
+      "Communication Services": 0.1598,
+      "Consumer Discretionary": 0.1287,
+      "Healthcare": 0.0612,
+      "Industrials": 0.0398,
+      "Financials": 0.0312,
+      "Consumer Staples": 0.0298,
+      "Energy": 0.0112,
+      "Utilities": 0.0098,
+      "Materials": 0.0087,
+      "Real Estate": 0.0075
+    }
+  },
+  {
+    "name": "Dow Jones Industrial Average",
+    "ticker": "^DJI",
+    "market": "US",
+    "sectorWeights": {
+      "Technology": 0.2198,
+      "Financials": 0.1987,
+      "Healthcare": 0.1523,
+      "Industrials": 0.1312,
+      "Consumer Discretionary": 0.0987,
+      "Communication Services": 0.0712,
+      "Consumer Staples": 0.0698,
+      "Energy": 0.0298,
+      "Materials": 0.0187,
+      "Utilities": 0.0054,
+      "Real Estate": 0.0044
+    }
+  },
+  {
+    "name": "Russell 2000",
+    "ticker": "^RUT",
+    "market": "US",
+    "sectorWeights": {
+      "Financials": 0.1798,
+      "Healthcare": 0.1687,
+      "Industrials": 0.1598,
+      "Technology": 0.1187,
+      "Consumer Discretionary": 0.1023,
+      "Energy": 0.0698,
+      "Real Estate": 0.0598,
+      "Materials": 0.0412,
+      "Consumer Staples": 0.0356,
+      "Communication Services": 0.0298,
+      "Utilities": 0.0345
+    }
+  },
+  {
+    "name": "S&P 500 Growth",
+    "ticker": "IVW",
+    "market": "US",
+    "sectorWeights": {
+      "Technology": 0.4012,
+      "Communication Services": 0.1398,
+      "Consumer Discretionary": 0.1187,
+      "Healthcare": 0.0987,
+      "Industrials": 0.0698,
+      "Financials": 0.0598,
+      "Consumer Staples": 0.0387,
+      "Energy": 0.0198,
+      "Materials": 0.0198,
+      "Utilities": 0.0198,
+      "Real Estate": 0.0139
+    }
+  },
+  {
+    "name": "S&P 500 Value",
+    "ticker": "IVE",
+    "market": "US",
+    "sectorWeights": {
+      "Financials": 0.2198,
+      "Healthcare": 0.1512,
+      "Industrials": 0.1098,
+      "Energy": 0.0898,
+      "Consumer Staples": 0.0887,
+      "Technology": 0.0798,
+      "Utilities": 0.0698,
+      "Real Estate": 0.0598,
+      "Communication Services": 0.0512,
+      "Consumer Discretionary": 0.0498,
+      "Materials": 0.0303
+    }
+  },
+  {
+    "name": "Nifty 50",
+    "ticker": "^NSEI",
+    "market": "IN",
+    "sectorWeights": {
+      "Financials": 0.3598,
+      "Technology": 0.1398,
+      "Energy": 0.1087,
+      "Consumer Discretionary": 0.0898,
+      "Materials": 0.0798,
+      "Healthcare": 0.0698,
+      "Consumer Staples": 0.0598,
+      "Industrials": 0.0398,
+      "Communication Services": 0.0298,
+      "Utilities": 0.0198,
+      "Real Estate": 0.0031
+    }
+  },
+  {
+    "name": "Sensex",
+    "ticker": "^BSESN",
+    "market": "IN",
+    "sectorWeights": {
+      "Financials": 0.3712,
+      "Technology": 0.1512,
+      "Energy": 0.1098,
+      "Consumer Discretionary": 0.0887,
+      "Materials": 0.0712,
+      "Healthcare": 0.0612,
+      "Consumer Staples": 0.0598,
+      "Industrials": 0.0387,
+      "Communication Services": 0.0287,
+      "Utilities": 0.0143,
+      "Real Estate": 0.0050
+    }
+  },
+  {
+    "name": "Nifty Next 50",
+    "ticker": "^NSMIDCP",
+    "market": "IN",
+    "sectorWeights": {
+      "Financials": 0.2398,
+      "Consumer Discretionary": 0.1398,
+      "Healthcare": 0.1198,
+      "Materials": 0.1098,
+      "Industrials": 0.0898,
+      "Technology": 0.0798,
+      "Consumer Staples": 0.0698,
+      "Energy": 0.0598,
+      "Utilities": 0.0498,
+      "Communication Services": 0.0298,
+      "Real Estate": 0.0120
+    }
+  },
+  {
+    "name": "Nifty Midcap 100",
+    "ticker": "NIFTYMIDCAP100.NS",
+    "market": "IN",
+    "sectorWeights": {
+      "Financials": 0.2198,
+      "Consumer Discretionary": 0.1598,
+      "Healthcare": 0.1298,
+      "Materials": 0.1098,
+      "Industrials": 0.1012,
+      "Technology": 0.0698,
+      "Consumer Staples": 0.0598,
+      "Energy": 0.0398,
+      "Communication Services": 0.0398,
+      "Utilities": 0.0398,
+      "Real Estate": 0.0306
+    }
+  }
+]
