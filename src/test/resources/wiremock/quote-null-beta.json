@@ -1,0 +1,14 @@
+{
+  "quoteResponse": {
+    "result": [
+      {
+        "symbol": "NEWCO",
+        "shortName": "New Company Inc.",
+        "regularMarketPrice": 10.00,
+        "currency": "USD",
+        "marketCap": null
+      }
+    ],
+    "error": null
+  }
+}

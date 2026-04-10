@@ -1,0 +1,16 @@
+{
+  "quoteSummary": {
+    "result": [
+      {
+        "assetProfile": {
+          "sector": "Technology",
+          "industry": "Software"
+        },
+        "defaultKeyStatistics": {
+          "beta": null
+        }
+      }
+    ],
+    "error": null
+  }
+}

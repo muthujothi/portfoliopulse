@@ -1,0 +1,21 @@
+{
+  "quoteResponse": {
+    "result": [
+      {
+        "symbol": "RELIANCE.NS",
+        "shortName": "Reliance Industries Limited",
+        "regularMarketPrice": 2900.00,
+        "currency": "INR",
+        "marketCap": 19650000000000
+      },
+      {
+        "symbol": "TCS.NS",
+        "shortName": "Tata Consultancy Services",
+        "regularMarketPrice": 3800.00,
+        "currency": "INR",
+        "marketCap": 13680000000000
+      }
+    ],
+    "error": null
+  }
+}

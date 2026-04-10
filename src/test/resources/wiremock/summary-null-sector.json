@@ -1,0 +1,19 @@
+{
+  "quoteSummary": {
+    "result": [
+      {
+        "assetProfile": {
+          "sector": null,
+          "industry": null
+        },
+        "defaultKeyStatistics": {
+          "beta": {
+            "raw": 1.05,
+            "fmt": "1.05"
+          }
+        }
+      }
+    ],
+    "error": null
+  }
+}

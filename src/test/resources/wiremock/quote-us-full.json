@@ -1,0 +1,28 @@
+{
+  "quoteResponse": {
+    "result": [
+      {
+        "symbol": "AAPL",
+        "shortName": "Apple Inc.",
+        "regularMarketPrice": 175.50,
+        "currency": "USD",
+        "marketCap": 2750000000000
+      },
+      {
+        "symbol": "MSFT",
+        "shortName": "Microsoft Corporation",
+        "regularMarketPrice": 420.00,
+        "currency": "USD",
+        "marketCap": 3120000000000
+      },
+      {
+        "symbol": "GOOG",
+        "shortName": "Alphabet Inc.",
+        "regularMarketPrice": 175.00,
+        "currency": "USD",
+        "marketCap": 2180000000000
+      }
+    ],
+    "error": null
+  }
+}

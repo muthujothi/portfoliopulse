@@ -1,0 +1,19 @@
+{
+  "quoteSummary": {
+    "result": [
+      {
+        "assetProfile": {
+          "sector": "Technology",
+          "industry": "Consumer Electronics"
+        },
+        "defaultKeyStatistics": {
+          "beta": {
+            "raw": 1.24,
+            "fmt": "1.24"
+          }
+        }
+      }
+    ],
+    "error": null
+  }
+}
