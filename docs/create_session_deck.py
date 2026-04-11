@@ -118,28 +118,30 @@ tx(s, "How spending more time in Plan Mode leads to less time debugging",
 
 r(s, 3.5, 3.55, 6.33, 0.035, C_REQ)
 
-# Five phase pills
+# Six phase pills
 C_TDD  = RGBColor(0x00, 0xD4, 0xFF)   # cyan — TDD phase
+C_IMPL = RGBColor(0x4A, 0xDE, 0x80)   # green — implementation/agentic build phase
 phases = [
     (C_REQ,  "Phase 1", "Requirements\nDiscovery"),
     (C_TECH, "Phase 2", "Technical\nDesign"),
     (C_DEEP, "Phase 3", "Deep System\nDesign"),
-    (C_META, "Phase 4", "Library &\nArchitecture\nResearch"),
-    (C_TDD,  "Phase 5", "Test-Driven\nDevelopment\nStrategy"),
+    (C_META, "Phase 4", "Library &\nArch Research"),
+    (C_TDD,  "Phase 5", "Test-Driven\nStrategy"),
+    (C_IMPL, "Phase 6", "Implementation\n+ Agentic Build"),
 ]
-x = 0.75
+x = 0.28
 for color, ph, name in phases:
-    r(s, x, 3.75, 2.3, 1.55, CARD2)
-    r(s, x, 3.75, 2.3, 0.06, color)
-    tx(s, ph, x, 3.88, 2.3, 0.3, sz=9, bold=True, color=color, align=PP_ALIGN.CENTER)
-    tx(s, name, x, 4.22, 2.3, 0.85, sz=12, bold=True, color=WHITE, align=PP_ALIGN.CENTER)
-    x += 2.4
+    r(s, x, 3.75, 2.12, 1.55, CARD2)
+    r(s, x, 3.75, 2.12, 0.06, color)
+    tx(s, ph, x, 3.88, 2.12, 0.3, sz=9, bold=True, color=color, align=PP_ALIGN.CENTER)
+    tx(s, name, x, 4.22, 2.12, 0.85, sz=11, bold=True, color=WHITE, align=PP_ALIGN.CENTER)
+    x += 2.15
 
-tx(s, "10+ Prompts · 5 Phases · 0 lines of implementation code written yet — that's the entire point.",
-   1.7, 5.48, 9.8, 0.38, sz=11, italic=True, color=MUTED, align=PP_ALIGN.CENTER)
+tx(s, "10+ Prompts · 6 Phases · Agentic sub-agents protect context during implementation — the full picture.",
+   1.3, 5.48, 10.5, 0.38, sz=11, italic=True, color=MUTED, align=PP_ALIGN.CENTER)
 
 r(s, 0.07, 7.1, 13.26, 0.04, C_REQ)
-tx(s, "Sources: ClaudePP_V1_TillTechDesignStartPromptsResponses.pdf  ·  DeepSystemDesign.pdf  ·  TestDrivenDevelopment.pdf",
+tx(s, "Sources: V1 Prompts PDF  ·  DeepSystemDesign.pdf  ·  TestDrivenDevelopment.pdf  ·  development_session.pdf",
    0.3, 7.18, 12.7, 0.28, sz=8, color=MUTED, align=PP_ALIGN.CENTER)
 
 
@@ -150,7 +152,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_REQ)
 header_band(s, "The Methodology: Plan First, Build Later",
             "Why we spent 10+ prompts across 5 phases and 0 lines of implementation code before touching an IDE",
-            "APPROACH", C_REQ, "02 / 12")
+            "APPROACH", C_REQ, "02 / 15")
 
 # Principle statement
 r(s, 0.2, 1.18, 12.93, 0.9, CARD2)
@@ -209,7 +211,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_REQ)
 header_band(s, "Phase 1 — Prompt 1: Start with Intent, Not a Spec",
             "The opening prompt frames the problem space — Claude is asked to ask questions, not build",
-            "REQUIREMENTS DISCOVERY", C_REQ, "03 / 12")
+            "REQUIREMENTS DISCOVERY", C_REQ, "03 / 15")
 
 # Full prompt
 prompt1 = (
@@ -269,7 +271,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_REQ)
 header_band(s, "Phase 1 — Prompts 2 & 3: Iterative Scoping",
             "Two prompts answer all of Claude's questions — each one closes a decision, not opens one",
-            "REQUIREMENTS DISCOVERY", C_REQ, "04 / 08")
+            "REQUIREMENTS DISCOVERY", C_REQ, "04 / 15")
 
 # Prompt 2 (left)
 p2 = (
@@ -343,7 +345,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_TECH)
 header_band(s, "The Pivot: Locking Context Before Moving Phases",
             "Prompt 4 — Before switching to tech design, make the session context durable",
-            "PHASE TRANSITION", C_TECH, "05 / 08")
+            "PHASE TRANSITION", C_TECH, "05 / 15")
 
 # The prompt
 p4 = (
@@ -414,7 +416,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_TECH)
 header_band(s, "Phase 2 — Technical Design: Review Before You Build",
             "Prompts 5 & 6 — Design is reviewed and refined collaboratively. Still no code.",
-            "TECHNICAL DESIGN", C_TECH, "06 / 08")
+            "TECHNICAL DESIGN", C_TECH, "06 / 15")
 
 # Prompt 5
 p5 = (
@@ -488,7 +490,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_DEEP)
 header_band(s, "Phase 3 — Deep System Design: Where Opus 4.6 Takes Over",
             "Prompt 7 — Stress-testing scalability and resilience before a single class is written",
-            "DEEP SYSTEM DESIGN", C_DEEP, "07 / 08")
+            "DEEP SYSTEM DESIGN", C_DEEP, "07 / 15")
 
 # Model switch callout — prominent
 r(s, 0.2, 1.18, 12.93, 0.75, CARD2)
@@ -566,7 +568,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_REQ)
 header_band(s, "Key Takeaways: The Intent-First Pattern",
             "What this session demonstrates about effective Claude Code collaboration",
-            "SUMMARY", C_REQ, "08 / 08")
+            "SUMMARY", C_REQ, "08 / 15")
 
 # Session stats strip
 r(s, 0.2, 1.18, 12.93, 0.85, CARD2)
@@ -635,7 +637,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_META)
 header_band(s, "Phase 3B — Research Before You Commit: The Library Investigation",
             "Prompted Claude to audit the Yahoo Finance dependency before writing a single import statement",
-            "DEEP SYSTEM DESIGN", C_META, "09 / 12")
+            "DEEP SYSTEM DESIGN", C_META, "09 / 15")
 
 # The prompt
 p_lib = (
@@ -712,7 +714,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_DEEP)
 header_band(s, "Architecture Lock-In: Diagrams Before Code",
             "Model switches back to Sonnet — implementation plan produced, architecture visualised. Still no code.",
-            "ARCHITECTURE SIGN-OFF", C_DEEP, "10 / 12")
+            "ARCHITECTURE SIGN-OFF", C_DEEP, "10 / 15")
 
 # Model switch strip
 r(s, 0.2, 1.18, 12.93, 0.62, CARD2)
@@ -792,7 +794,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_TDD)
 header_band(s, "Phase 5 — Test-Driven Strategy: Design Tests Before Code",
             "The last planning phase — TDD strategy designed so every implementation prompt has a test gate",
-            "TEST-DRIVEN DEVELOPMENT", C_TDD, "11 / 12")
+            "TEST-DRIVEN DEVELOPMENT", C_TDD, "11 / 15")
 
 # Full TDD prompt
 p_tdd = (
@@ -900,7 +902,7 @@ s = prs.slides.add_slide(BLANK); bg(s)
 r(s, 0, 0, 0.07, 7.5, C_REQ)
 header_band(s, "The Full Arc: What Agentic Development Actually Looks Like",
             "The counter-intuitive truth — more time planning with Claude = faster, cleaner implementation",
-            "FULL SUMMARY", C_REQ, "12 / 12")
+            "FULL SUMMARY", C_REQ, "12 / 15")
 
 # Timeline strip — the full journey
 r(s, 0.2, 1.18, 12.93, 1.35, CARD2)
@@ -984,6 +986,252 @@ r(s, 0.07, 7.1, 13.26, 0.04, C_REQ)
 tx(s,
     "PortfolioPulse — Full Working Session  ·  Claude Code  ·  Sonnet ⇄ Opus 4.6  ·  "
     "Sources: V1 Prompts PDF · DeepSystemDesign.pdf · TestDrivenDevelopment.pdf",
+   0.3, 7.18, 12.7, 0.28, sz=8, color=MUTED, align=PP_ALIGN.CENTER)
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# SLIDE 13 — PHASE 6: THE IMPLEMENTATION KICKOFF
+# ══════════════════════════════════════════════════════════════════════════════
+C_IMPL = RGBColor(0x4A, 0xDE, 0x80)   # green
+
+s = prs.slides.add_slide(BLANK); bg(s)
+r(s, 0, 0, 0.07, 7.5, C_IMPL)
+header_band(s, "Phase 6 — The Kickoff: Planning Ends, Building Begins",
+            "After 5 phases and 10+ prompts of pure planning, a single decision opens the gate to implementation",
+            "IMPLEMENTATION KICKOFF", C_IMPL, "13 / 15")
+
+# The transition moment — centre stage
+r(s, 0.2, 1.18, 12.93, 0.72, CARD2)
+r(s, 0.2, 1.18, 12.93, 0.06, C_IMPL)
+tx(s,
+    "The session notes record: \"Kick off the code generation after all the stages of deep planning.\" "
+    "No elaborate prompt needed. The planning phases did the work. The implementation prompt is a gate open, not a specification.",
+   0.38, 1.28, 12.5, 0.55, sz=12, color=WHITE, wrap=True)
+
+# Three deliberate decisions made at kickoff
+r(s, 0.2, 2.05, 12.93, 0.32, CARD)
+tx(s, "THREE DELIBERATE DECISIONS MADE BEFORE THE FIRST LINE OF CODE",
+   0.35, 2.1, 12.5, 0.25, sz=9, bold=True, color=C_IMPL)
+
+decisions = [
+    (C_IMPL, "Model Selection",
+     "Ideally Opus 4.6 for code generation depth",
+     "Used Sonnet 4.6 to conserve daily token budget",
+     '"Ideally I would switch the model to Opus 4.6 while\nthe code gen kicks in, to save tokens for the day I didn\'t"'),
+    (C_TDD,  "Context Management",
+     "Did NOT clear the session context",
+     "50% token space still available — stays useful for code review",
+     '"I did not clear the session as my context still has\n50% token space. Context is still a productive workspace."'),
+    (C_META, "Skills Disabled",
+     "No Claude Code skills activated",
+     "Every skill consumes context — preserved for code discussion",
+     '"I have not enabled any skills so far as I want my\ncontext for code discussion."'),
+]
+x = 0.2
+for color, title, good, reason, quote in decisions:
+    r(s, x, 2.48, 4.27, 3.45, CARD)
+    r(s, x, 2.48, 0.07, 3.45, color)
+    tx(s, title, x+0.15, 2.58, 3.98, 0.32, sz=12, bold=True, color=color)
+    r(s, x+0.15, 3.0, 3.95, 0.04, color)
+    tx(s, "IDEAL →", x+0.15, 3.08, 1.1, 0.25, sz=8, bold=True, color=C_IMPL)
+    tx(s, good, x+1.28, 3.08, 2.85, 0.25, sz=9, color=WHITE)
+    tx(s, "ACTUAL →", x+0.15, 3.38, 1.1, 0.25, sz=8, bold=True, color=C_META)
+    tx(s, reason, x+1.28, 3.38, 2.85, 0.25, sz=9, color=WHITE)
+    r(s, x+0.15, 3.7, 3.95, 0.04, RGBColor(0x30, 0x40, 0x55))
+    tx(s, quote, x+0.15, 3.78, 3.98, 0.95, sz=8.5, italic=True, color=MUTED, wrap=True)
+    x += 4.37
+
+teaching_note(s, 0.2, 6.08, 12.93, 0.88,
+    "The kickoff moment reveals that context is a finite, managed resource — not an infinite scratch pad. "
+    "Every decision (model choice, context clear vs retain, skills on/off) is a context budget call. "
+    "This is what separates experienced Claude Code users from beginners: "
+    "beginners start a new session for everything. Experts know when to preserve, when to clear, and what each costs.")
+
+r(s, 0.07, 7.1, 13.26, 0.04, C_IMPL)
+tx(s, "Source: development_session.pdf — session annotations at implementation kickoff",
+   0.3, 7.18, 12.7, 0.28, sz=8, color=MUTED, align=PP_ALIGN.CENTER)
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# SLIDE 14 — THE AGENTIC CONTEXT PROTECTION MODEL
+# ══════════════════════════════════════════════════════════════════════════════
+s = prs.slides.add_slide(BLANK); bg(s)
+r(s, 0, 0, 0.07, 7.5, C_IMPL)
+header_band(s, "The Agentic Model: Claude Protects Its Own Context",
+            "The most important insight of the session — Claude autonomously delegates to sub-agents. The user never asked.",
+            "AGENTIC CONTEXT PROTECTION", C_IMPL, "14 / 15")
+
+# THE KEY QUOTE — front and centre
+r(s, 0.2, 1.18, 12.93, 0.88, RGBColor(0x05, 0x22, 0x12))
+r(s, 0.2, 1.18, 12.93, 0.07, C_IMPL)
+tx(s, "📌  DIRECT SESSION ANNOTATION — VERBATIM", 0.38, 1.28, 9, 0.25, sz=8, bold=True, color=C_IMPL)
+tx(s, "\"Claude handles the code development to sub-agents to protect the context — "
+       "important point to note — I did not have to say that.\"",
+   0.38, 1.52, 12.5, 0.48, sz=15, bold=True, italic=True, color=WHITE, wrap=True)
+
+# The model diagram — centre of slide
+# Main conversation box
+r(s, 0.2, 2.22, 3.8, 3.2, CARD2)
+r(s, 0.2, 2.22, 3.8, 0.07, C_TDD)
+tx(s, "MAIN CONVERSATION\n(User ↔ Claude)", 0.3, 2.33, 3.6, 0.45, sz=10, bold=True,
+   color=C_TDD, align=PP_ALIGN.CENTER)
+main_items = [
+    "Architecture decisions",
+    "Design review & refinement",
+    "Test result interpretation",
+    "Scope & priority calls",
+    "Error diagnosis",
+    "Context: PRESERVED",
+]
+y = 2.85
+for item in main_items:
+    col = C_IMPL if "PRESERVED" in item else MUTED
+    bold = "PRESERVED" in item
+    tx(s, ("✓  " if "PRESERVED" in item else "▸  ") + item,
+       0.35, y, 3.45, 0.28, sz=9.5, color=col, bold=bold)
+    y += 0.34
+
+# Arrow right
+tx(s, "delegates\ncode tasks\n→", 4.1, 3.3, 1.1, 0.7, sz=10, bold=True,
+   color=C_IMPL, align=PP_ALIGN.CENTER)
+tx(s, "results\nreturned\n←", 4.1, 4.1, 1.1, 0.7, sz=10, bold=True,
+   color=C_IMPL, align=PP_ALIGN.CENTER)
+
+# Sub-agent box
+r(s, 5.3, 2.22, 3.8, 3.2, CARD2)
+r(s, 5.3, 2.22, 3.8, 0.07, C_META)
+tx(s, "SUB-AGENT\n(Fresh Context Window)", 5.4, 2.33, 3.6, 0.45, sz=10, bold=True,
+   color=C_META, align=PP_ALIGN.CENTER)
+sub_items = [
+    "Code generation (full files)",
+    "Test implementation",
+    "Refactoring tasks",
+    "File writes & edits",
+    "Own full token budget",
+    "Context: ISOLATED",
+]
+y = 2.85
+for item in sub_items:
+    col = C_META if "ISOLATED" in item else MUTED
+    bold = "ISOLATED" in item
+    tx(s, ("⚡  " if "ISOLATED" in item else "▸  ") + item,
+       5.45, y, 3.5, 0.28, sz=9.5, color=col, bold=bold)
+    y += 0.34
+
+# Why this matters — right panel
+r(s, 9.3, 2.22, 3.83, 3.2, CARD)
+r(s, 9.3, 2.22, 3.83, 0.07, C_IMPL)
+tx(s, "WHY THIS MATTERS", 9.45, 2.32, 3.55, 0.3, sz=10, bold=True, color=C_IMPL)
+
+why_items = [
+    ("Generates without clogging",
+     "Code gen is verbose. Sub-agent output doesn't fill the main context window."),
+    ("Full budget for complex tasks",
+     "Sub-agent starts with 100% tokens — can handle large file generation cleanly."),
+    ("Main context stays sharp",
+     "You keep discussing architecture without scrolling past 800 lines of generated code."),
+    ("Autonomous orchestration",
+     "Claude decides when to delegate. You don't manage the sub-agent lifecycle."),
+]
+y = 2.68
+for title, desc in why_items:
+    tx(s, "▸  " + title, 9.45, y, 3.55, 0.27, sz=9.5, bold=True, color=C_IMPL)
+    tx(s, "   " + desc, 9.45, y + 0.27, 3.55, 0.32, sz=8.5, color=MUTED, wrap=True)
+    y += 0.72
+
+# Auto-compaction strip
+r(s, 0.2, 5.57, 12.93, 0.42, CARD2)
+r(s, 0.2, 5.57, 0.07, 0.42, C_TDD)
+tx(s, "⚡  AUTO-COMPACTION  —  When the main context fills up during a long implementation session, "
+       "Claude Code automatically compacts the conversation history to reclaim token space. "
+       "Session note: \"Notice the auto compaction of the conversation to get back the context memory.\"",
+   0.35, 5.63, 12.5, 0.32, sz=9.5, color=WHITE, wrap=True)
+
+teaching_note(s, 0.2, 6.1, 12.93, 0.88,
+    "The sub-agent model is the single most important agentic behaviour to understand. "
+    "It means Claude Code is not just a chat interface with file access — it is an orchestrator. "
+    "The main conversation is the control plane. Sub-agents are the execution plane. "
+    "Claude routes work between them autonomously. Your job is to stay on the control plane: "
+    "review, decide, steer. Let the sub-agents generate, write, and test.")
+
+r(s, 0.07, 7.1, 13.26, 0.04, C_IMPL)
+tx(s, "Source: development_session.pdf — \"Claude handles the code development to sub agents to protect the context\"",
+   0.3, 7.18, 12.7, 0.28, sz=8, color=MUTED, align=PP_ALIGN.CENTER)
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# SLIDE 15 — THE FULL TERMINAL LOOP + COMPLETE ARC
+# ══════════════════════════════════════════════════════════════════════════════
+s = prs.slides.add_slide(BLANK); bg(s)
+r(s, 0, 0, 0.07, 7.5, C_IMPL)
+header_band(s, "The Terminal as a Complete Development Environment",
+            "Git, commits, memory, context — everything managed from within Claude Code without leaving the terminal",
+            "DEVELOPMENT LOOP", C_IMPL, "15 / 15")
+
+# Three "never left the terminal" moments
+moments = [
+    (C_IMPL, "git add + commit",
+     "Initial Git Commit",
+     '"Do an initial commit — I should have done it already. But this is to show that '
+     'you can do everything from within the Claude Code terminal without leaving it."',
+     [
+         "Staged files from Claude Code prompt",
+         "Commit message authored by Claude",
+         "git push executed in-session",
+         "No IDE or terminal tab switch needed",
+     ]),
+    (C_TDD,  "profile memory",
+     "Memory Persisted to Profile",
+     '"Got it added to Claude personal profile memory."',
+     [
+         "Key project decisions written to memory",
+         "Survives session end and context clear",
+         "Auto-loaded in future sessions",
+         "No manual note-taking needed",
+     ]),
+    (C_META, "auto-compaction",
+     "Token Pressure → Plan Pivot",
+     '"While the implementation is happening I\'m losing out on tokens, so taking a '
+     'detour — and change of plan as below."',
+     [
+         "Recognised token pressure mid-session",
+         "Auto-compaction triggered by Claude Code",
+         "Deliberate scope pivot to stay productive",
+         "Adapted plan without losing context",
+     ]),
+]
+x = 0.2
+for color, icon, title, quote, items in moments:
+    r(s, x, 1.18, 4.27, 4.62, CARD)
+    r(s, x, 1.18, 0.07, 4.62, color)
+    r(s, x+0.12, 1.28, 4.02, 0.28, CARD2)
+    tx(s, icon, x+0.22, 1.3, 3.9, 0.24, sz=8, bold=True, color=color)
+    tx(s, title, x+0.15, 1.62, 3.95, 0.35, sz=13, bold=True, color=color)
+    r(s, x+0.15, 2.05, 3.9, 0.04, RGBColor(0x30, 0x40, 0x55))
+    tx(s, quote, x+0.15, 2.13, 3.95, 1.05,
+       sz=9, italic=True, color=MUTED, wrap=True)
+    r(s, x+0.15, 3.25, 3.9, 0.04, RGBColor(0x30, 0x40, 0x55))
+    yi = 3.35
+    for item in items:
+        tx(s, "▸  " + item, x+0.18, yi, 3.8, 0.28, sz=9.5, color=WHITE)
+        yi += 0.32
+    x += 4.37
+
+# GitHub confirmation
+r(s, 0.2, 5.93, 12.93, 0.5, RGBColor(0x05, 0x22, 0x12))
+r(s, 0.2, 5.93, 12.93, 0.06, C_IMPL)
+tx(s, "🚀  BASE COMMIT LIVE:", 0.35, 6.01, 2.5, 0.33, sz=10, bold=True, color=C_IMPL)
+tx(s, "github.com/muthujothi/portfoliopulse",
+   2.88, 6.01, 5, 0.33, sz=11, bold=True, color=WHITE)
+tx(s, "— confirmed from within the Claude Code terminal session",
+   7.9, 6.06, 5.0, 0.28, sz=9, italic=True, color=MUTED)
+
+teaching_note(s, 0.2, 6.55, 12.93, 0.45,
+    "The full loop: intent → plan → design → test strategy → code generation (via sub-agents) → commit → memory → repeat. "
+    "Every step happened inside Claude Code. The terminal is not a tool you visit. It is the environment you live in.")
+
+r(s, 0.07, 7.1, 13.26, 0.04, C_IMPL)
+tx(s, "PortfolioPulse — Complete Working Session  ·  6 Phases  ·  Claude Code + Agentic Sub-Agents  ·  github.com/muthujothi/portfoliopulse",
    0.3, 7.18, 12.7, 0.28, sz=8, color=MUTED, align=PP_ALIGN.CENTER)
 
 

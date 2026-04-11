@@ -144,6 +144,7 @@ async function analyze() {
 function subscribeProgress(requestId) {
   showProgress('Fetching market data…', 30);
   const es = new EventSource(`/api/portfolio/progress/${requestId}`);
+  let resultHandled = false;
 
   es.addEventListener('progress', (e) => {
     const data = JSON.parse(e.data);
@@ -156,10 +157,12 @@ function subscribeProgress(requestId) {
         break;
       case 'COMPLETE':
         showProgress('Done!', 100);
+        resultHandled = true;
         es.close();
-        setTimeout(() => fetchResult(requestId), 300);
+        fetchResult(requestId);
         break;
       case 'ERROR':
+        resultHandled = true;
         es.close();
         hideProgress();
         document.getElementById('input-section').style.display = '';
@@ -171,8 +174,10 @@ function subscribeProgress(requestId) {
 
   es.onerror = () => {
     es.close();
-    // Attempt to fetch result anyway — might already be complete
-    fetchResult(requestId);
+    if (!resultHandled) {
+      // SSE dropped before COMPLETE — try to fetch result anyway
+      fetchResult(requestId);
+    }
   };
 }
 
@@ -181,8 +186,8 @@ async function fetchResult(requestId) {
   try {
     const res = await fetch(`/api/portfolio/result/${requestId}`);
     if (res.status === 404) {
-      showError('Result not found. Please try again.');
       reset();
+      showError('Result not found. Please try again.');
       return;
     }
     const data = await res.json();
@@ -387,8 +392,8 @@ function scoreColor(score) {
 
 function scoreTagClass(score) {
   if (score >= 70) return 'tag-green';
-  if (score >= 40) return 'tag-yellow';
   if (score === 50) return 'tag-grey'; // pending stubs
+  if (score >= 40) return 'tag-yellow';
   return 'tag-red';
 }
 
